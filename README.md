@@ -4,7 +4,7 @@ I build practical, privacy-friendly tools for people learning to code.
 
 ## 🚀 Featured project
 
-### [CLIP](https://github.com/Roni0master/codementor)
+### [CLIP](https://github.com/Roni0master/clip)
 
 **An offline coding mentor for students.** Paste an error or your code, and it explains what went wrong, shows the fix and teaches the concept behind it, with no internet connection.
 
@@ -14,7 +14,7 @@ I build practical, privacy-friendly tools for people learning to code.
 - 🔐 Private by design: everything runs and stays on the user's device
 - ✅ Zero dependencies, 219 automated checks, MIT licensed
 
-<a href="https://github.com/Roni0master/codementor"><img src="https://github.com/Roni0master/codementor/raw/main/docs/screenshots/chat-error.jpg" width="640" alt="CLIP explaining a Python error, pointing at the exact line and the real cause"></a>
+<a href="https://github.com/Roni0master/clip"><img src="https://github.com/Roni0master/clip/raw/main/docs/screenshots/chat-error.jpg" width="640" alt="CLIP explaining a Python error, pointing at the exact line and the real cause"></a>
 
 ## 🛠️ Tech I work with
 
@@ -33,4 +33,4 @@ I build practical, privacy-friendly tools for people learning to code.
 
 ## 📫 Get in touch
 
-Open an [issue on CLIP](https://github.com/Roni0master/codementor/issues) and I'll get back to you.
+Open an [issue on CLIP](https://github.com/Roni0master/clip/issues) and I'll get back to you.
